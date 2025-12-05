@@ -1,0 +1,5 @@
+{
+  "name": "Smart Travel Assistant",
+  "description": "An intelligent digital companion for airport travelers. Scans ticket info to provide real-time personalized flight details, journey steps, and smart terminal maps with live wait times using Gemini AI.",
+  "requestFramePermissions": []
+}
